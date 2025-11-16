@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="lab09/lab09.csproj" />
+  <Project Path="WeatherAPI/WeatherAPI.csproj" Id="74e88c0e-6cfb-42a0-9342-7f03bc4fbb0b" />
+</Solution>
